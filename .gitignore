@@ -1,0 +1,16 @@
+# SQL Server / Visual Studio local files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.log
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
